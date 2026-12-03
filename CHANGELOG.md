@@ -1,3 +1,11 @@
+## [0.22.0](https://github.com/alexgavrusev/obsidian-format-with-prettier/compare/0.21.0...0.22.0) (2026-12-03)
+
+### Miscellaneous Chores
+
+* **deps:** bump the development group across 1 directory with 11 updates ([1675ca6](https://github.com/alexgavrusev/obsidian-format-with-prettier/commit/1675ca6e67d4728a1d006d6ae91c3582c4f4d476))
+* **deps:** bump the production group across 1 directory with 3 updates ([6d92c7a](https://github.com/alexgavrusev/obsidian-format-with-prettier/commit/6d92c7a14bad6ecbd1d2adaf6998d68c9e45cd75))
+* remove redundant eslint config ([e4913fb](https://github.com/alexgavrusev/obsidian-format-with-prettier/commit/e4913fb6500ccd10f18ba7047e1b417cf073f1a3))
+
 ## [0.21.0](https://github.com/alexgavrusev/obsidian-format-with-prettier/compare/0.20.1...0.21.0) (2026-09-02)
 
 ### Miscellaneous Chores
