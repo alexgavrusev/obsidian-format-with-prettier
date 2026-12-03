@@ -1,5 +1,4 @@
 // @ts-check
-import eslint from "@eslint/js";
 import tseslint from "typescript-eslint";
 import obsidianmd from "eslint-plugin-obsidianmd";
 
@@ -17,7 +16,6 @@ export default tseslint.config(
       "esbuild.config.mjs",
     ],
   },
-  eslint.configs.recommended,
   ...tseslint.configs.strictTypeChecked,
   ...obsidianmd.configs.recommended,
   {
